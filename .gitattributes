@@ -1,0 +1,8 @@
+* text=auto
+*.bat -text
+*.sh text eol=lf
+*.glsl text eol=lf
+*.frag text eol=lf
+*.vert text eol=lf
+*.geom text eol=lf
+*.comp text eol=lf
